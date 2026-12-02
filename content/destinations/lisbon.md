@@ -10,7 +10,7 @@ score: 8.6
 tagline: Tiled facades, river light and boutique stays for a fraction of Paris prices.
 best_time: April to June and mid-September to October for warm days, fewer crowds and better rates.
 published: 2026-11-23
-featured: true
+featured: false
 art: { sky: "#F2D7B6", sea: "#3E6E8E", land: ["#C98B5E", "#A86A45", "#7A4A31"], sun: "#F7EBDD" }
 links:
   hotel: ""
