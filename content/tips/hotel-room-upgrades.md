@@ -7,7 +7,6 @@ title: "How to get a hotel room upgrade: tips from behind the front desk"
 category: Hotels
 summary: What actually decides who gets the better room, and how to ask for one without paying full price.
 published: 2026-12-04
-draft: true
 products: []
 sponsored: false
 ---
