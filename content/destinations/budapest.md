@@ -10,7 +10,7 @@ score: 8.7
 tagline: Thermal baths, grand cafés and Danube views, with five-star style at three-star prices.
 best_time: April to June and September to October for mild weather; mid-November to December for Christmas markets and steaming outdoor baths.
 published: 2026-12-02
-featured: true
+featured: false
 art: { sky: "#E6D3C2", sea: "#35566B", land: ["#B08A5B", "#8C6A44", "#5E4630"], sun: "#F3DFB8" }
 links:
   hotel: ""

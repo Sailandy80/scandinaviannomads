@@ -10,8 +10,7 @@ score: 8.7
 tagline: Palace hotels, orange-scented patios and €3 tapas, with winter sun when Scandinavia is dark.
 best_time: March to May and October to November for warm days and blue skies; December to February for mild winter sun and the lowest hotel rates.
 published: 2026-12-09
-featured: false
-draft: true
+featured: true
 art: { sky: "#F4DCC0", sea: "#4F6F7A", land: ["#D19A5B", "#B07A44", "#7E5431"], sun: "#F6E7C8" }
 links:
   hotel: ""
