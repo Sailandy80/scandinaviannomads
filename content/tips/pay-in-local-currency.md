@@ -9,7 +9,6 @@ summary: The one question at the card terminal that quietly costs travellers mon
 published: 2026-12-11
 products: []
 sponsored: false
-draft: true
 ---
 
 You have chosen the hotel carefully, found the lunch deal and skipped the airport taxi. Then, at the end of the meal, the waiter hands you the card machine and it asks a simple question: *pay in EUR or NOK?* Choosing your home currency feels safe. It is usually the most expensive button on the screen.
