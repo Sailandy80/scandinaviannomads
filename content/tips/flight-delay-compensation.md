@@ -9,7 +9,6 @@ summary: Europe's passenger rights can be worth up to €600 a person. Here is w
 published: 2026-12-18
 products: []
 sponsored: false
-draft: true
 ---
 
 Winter is the season of de-icing queues and red departures boards. In Europe, a delay can at least be worth something. Under EU Regulation 261/2004, often just called EU261, a long delay or a late cancellation can earn you up to €600 per person, on top of meals and a hotel while you wait.
