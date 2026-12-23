@@ -10,8 +10,7 @@ score: 8.9
 tagline: A palace-style riad with a courtyard pool for the price of a chain hotel at home, winter sun and snow-capped mountains on the horizon.
 best_time: March to May and October to November for warm, comfortable days; December to February for cheap winter sun with cold nights.
 published: 2026-12-23
-featured: false
-draft: true
+featured: true
 art: { sky: "#F6D7B8", sea: "#B5563A", land: ["#D9895B", "#A8553A", "#6E3B2E"], sun: "#FCE6B6" }
 links:
   hotel: ""

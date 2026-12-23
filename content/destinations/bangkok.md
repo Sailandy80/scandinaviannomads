@@ -10,7 +10,7 @@ score: 9.2
 tagline: Five-star hotels at mid-range prices, Michelin-listed street food and river sunsets for the price of a boat ticket.
 best_time: November to February for dry, sunny days; May to October for the lowest hotel rates, with heavy showers.
 published: 2026-12-16
-featured: true
+featured: false
 art: { sky: "#F3D2B3", sea: "#5A5F7A", land: ["#C98A4B", "#9A5F3C", "#5E3B34"], sun: "#FBE3B0" }
 links:
   hotel: ""
