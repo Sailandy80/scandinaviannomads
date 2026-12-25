@@ -7,7 +7,6 @@ title: "Stay connected abroad without roaming bills: a practical guide to travel
 category: Gear
 summary: Inside Europe your home plan usually works as normal. Further afield, a travel eSIM can cut your data bill to a fraction of roaming. Here is how to set one up, and the mistakes to avoid.
 published: 2026-12-25
-draft: true
 products: []
 sponsored: false
 ---
