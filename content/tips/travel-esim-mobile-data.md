@@ -12,7 +12,7 @@ products: []
 sponsored: false
 ---
 
-Few things spoil the glow of a lovely hotel faster than a text from your phone company telling you that you have just spent a small fortune on data. I have watched it happen to colleagues, guests and, once or twice in the early days, to myself. The good news is that staying online abroad is now cheap and easy, as long as you know which rules apply where you are going.
+Few things spoil the glow of a lovely hotel faster than a text from your phone company telling you that you have just spent a small fortune on data. The good news is that staying online abroad is now cheap and easy, as long as you know which rules apply where you are going.
 
 ## 1. Inside Europe: check before you buy anything
 
@@ -25,7 +25,7 @@ A few things worth knowing:
 - **Not every European country is covered.** Switzerland, the UK, Turkey and the Balkan countries outside the EU are not part of the scheme. Some operators include the UK or Switzerland anyway, but many do not, so check your own plan before you go.
 - **Ships and planes are the trap.** At sea and in the air your phone may connect to a satellite network, which is not covered and can be very expensive. On a ferry or cruise, switch off mobile data or use flight mode and Wi-Fi.
 
-For a weekend in Lisbon or a week in Seville, you most likely need to do nothing at all.
+For a weekend in Lisbon, you most likely need to do nothing at all.
 
 ## 2. Outside Europe: this is where an eSIM pays off
 
@@ -54,12 +54,8 @@ Prices vary a lot between providers and destinations, so compare before you buy.
 
 - **Buy for the country, not the world.** Single-country plans are usually much cheaper than global ones. Regional plans (Southeast Asia, Europe, Latin America) make sense for multi-country trips.
 - **Estimate honestly.** Maps, messaging and some social media use far less data than you think. Video calls and streaming use far more. For a week of normal use, a few gigabytes is usually enough. Leave the films to the hotel Wi-Fi.
-- **Be careful with "unlimited".** Many unlimited plans slow down after a daily amount. That is fine for maps and messages, frustrating for uploading photos.
+- **Be careful with "unlimited".** Many unlimited plans slow down after a daily amount.
 - **Check your own operator too.** Some Scandinavian operators sell their own travel packages for popular destinations, and these can be competitive.
-
-## 6. A word on Wi-Fi
-
-Hotel and café Wi-Fi is fine for streaming and browsing, but be a little careful on open networks. Avoid logging in to your bank on public Wi-Fi if you can use mobile data instead. This is one more reason a cheap data plan is worth having: you are not forced onto whatever network happens to be nearby.
 
 ## The budget luxury bottom line
 
