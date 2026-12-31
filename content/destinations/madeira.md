@@ -10,8 +10,7 @@ score: 8.6
 tagline: Spring in January, cliff-top pools and garden quintas, with levada walks that cost a few euros and views that feel priceless.
 best_time: April to June and September to October for warm days, flowers and the best hiking; November to March for mild winter sun at around 20°C and the best hotel rates.
 published: 2026-12-30
-featured: false
-draft: true
+featured: true
 art: { sky: "#CFE3E6", sea: "#2F6A86", land: ["#6E9A5B", "#4C7A45", "#2F5232"], sun: "#F6EBC8" }
 links:
   hotel: ""
