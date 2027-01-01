@@ -7,7 +7,6 @@ title: "Tipping abroad: how much to leave, and when to leave nothing"
 category: Food & Dining
 summary: A practical, country-by-country guide to tipping in restaurants, hotels and taxis, from someone who has stood on both sides of the bill.
 published: 2027-01-01
-draft: true
 products: []
 sponsored: false
 ---
